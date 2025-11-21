@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en"> 
+    <head>  
+        <style>
+             body {
+    background-image:url('https://static.vecteezy.com/system/resources/previews/004/592/314/non_2x/numbers-and-mathematics-operations-seamless-pattern-arithmetic-background-illustration-vector.jpg')
+  }
+     h1 {
+    color: rgb(79, 237, 36);
+    }
+   span {
+    color: rgb(37, 125, 250);
+    }
+    </style>
+        <meta charset ="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Calculadora</title>
+    </head>
+
+    <body>
+        <main class="calculadora">
+        
+        <h1> Laboratorio Calculadora </h1>
+        <div class="input-group">
+            <label for="numero1">Número 1:</label>
+            <input type="number" id="numero1" name="num1" placeholder="e.g. 19.43" value="15.05" step="any">
+        </div>
+
+        <div class="input-group">
+            <label for="numero2">Número 2:</label>
+            <input type="number" id="numero2" name="num2" placeholder="e.g. 3.14" value="4.22" step="any">
+        </div>
+        <div> 
+            <label for="operacion">Elige una opción:</label>
+                <select id="operacion" name="operacion">
+                <option value="1">Suma</option>
+                <option value="2">Resta</option>
+                <option value="3">Multiplicacion</option>
+                <option value="4">Division</option>
+                </select>
+        </div>
+        <button id="cal-btn" class="btn-primary" onclick="calculaClick()">
+            Calcular 
+        </button>
+
+         <p>Recuerda ver la consola.
+         <span>El reultado de la se muestra en la consola.</span></p>
+            
+        </main>
+
+
+        <script src = "script.js"></script>
+    </body>
+ </html>
